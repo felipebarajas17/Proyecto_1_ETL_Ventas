@@ -1,0 +1,29 @@
+ID_VENTA,FECHA,PRODUCTO,CATEGORIA,CANTIDAD,PRECIO_UNITARIO,CIUDAD,METODO_PAGO,NOTAS,TOTAL_VENTA
+1001,2026-11-01,Teclado Mecanico,Perifericos,2,185000.0,BOGOTA,Tarjeta,Entrega normal,370000.0
+1002,2026-11-01,  mouse gamer ,perifericos,1,95000.0,MEDELLIN,efectivo,,95000.0
+1003,2026-01-11,Monitor 24 Pulgadas,Pantallas,1,720000.0,  CALI,TARJETA,Cliente VIP,720000.0
+1004,2026-11-02,TECLADO MECANICO,Perifericos,2,185000.0,BOGOTA,Tarjeta,,370000.0
+1007,2026-11-03,Silla Ergonomica,Muebles,1,890000.0,MEDELLIN,Tarjeta,,890000.0
+1008,2026-11-03,Cable USB-C,Accesorios,5,25000.0,CARTAGENA,Efectivo,,125000.0
+1009,2026-11-03,  cable usb-c ,accesorios,5,25000.0,CARTAGENA,efectivo ,,125000.0
+1010,2026-11-04,"Laptop 15""",Computadores,1,3250000.0,BOGOTA,Transferencia,,3250000.0
+1013,2026-11-05,Disco SSD 1TB,Almacenamiento,2,310000.0,BUCARAMANGA,Tarjeta,,620000.0
+1014,2026-11-05,disco ssd 1tb,almacenamiento,2,310000.0,BUCARAMANGA,tarjeta,,620000.0
+1017,2026-11-06,Monitor 27 Curvo,Pantallas,1,1150000.0,MEDELLIN,Tarjeta,,1150000.0
+1019,2026-11-07,Teclado Mecanico,Perifericos,1,185000.0,,Tarjeta,Ciudad vacia,185000.0
+1020,2026-11-07,Lampara Escritorio,,2,110000.0,BARRANQUILLA,Transferencia,Categoria vacia,220000.0
+1021,2026-11-07,  AUDIFONOS BLUETOOTH ,Audio,2,140000.0,BOGOTA,,,280000.0
+1022,2026-11-08,Cargador Rapido 65W,Accesorios,3,88000.0,MEDELLIN,Tarjeta,,264000.0
+1023,2026-11-08,Camara Web 4K,Perifericos,1,460000.0,CALI,Transferencia,,460000.0
+1024,2026-11-08,Webcam HD,Perifericos,2,130000.0,BOGOTÁ,Efectivo,Con tilde,260000.0
+1025,2026-11-09,Soporte Laptop,Muebles,1,79000.0,MANIZALES,Tarjeta,,79000.0
+1026,2026-11-09,Disco SSD 1TB,Almacenamiento,1,310000.0,MEDELLÍN,Tarjeta,,310000.0
+1027,2026-11-10,Parlantes Escritorio,Audio,2,195000.0,CARTAGENA,Efectivo,,390000.0
+1028,2026-11-10,  silla ergonomica ,Muebles,1,890000.0,MEDELLIN,Tarjeta,,890000.0
+1030,2026-11-11,Adaptador HDMI,Accesorios,2,42000.0,CALI,Tarjeta,,84000.0
+1031,2026-11-11,Teclado Mecanico,Perifericos,2,185000.0,BOGOTA,Tarjeta,,370000.0
+1032,2026-11-12,Tablet 10 Pulgadas,Computadores,1,1280000.0,BARRANQUILLA,Transferencia,,1280000.0
+1034,2026-11-12,,Accesorios,4,15000.0,CALI,Efectivo,Producto vacio,60000.0
+1035,2026-11-13,Mouse Inalambrico,Perifericos,10,8250000.0,BOGOTA,Transferencia,Formato moneda mixto,82500000.0
+1036,2026-11-13,Teclado Mecánico,Periféricos,1,185000.0,BOGOTA,Tarjeta,Con tildes,185000.0
+1038,2026-11-14,Base Laptop Aluminio,Muebles,2,95000.0,CALI,Cripto,Metodo desconocido,190000.0

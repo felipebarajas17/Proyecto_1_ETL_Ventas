@@ -1,0 +1,41 @@
+id_venta,fecha,producto,categoria,cantidad,precio_unitario,ciudad,metodo_pago,notas
+1001,2026-11-01,Teclado Mecanico,Perifericos,2,185000,Bogota,Tarjeta,Entrega normal
+1002,2026-11-01,  mouse gamer ,perifericos,1,$95.000,Medellin,efectivo,
+1003,01/11/2026,Monitor 24 Pulgadas,Pantallas,1,720000,  cali,TARJETA,Cliente VIP
+1004,2026-11-02,TECLADO MECANICO,Perifericos,2,185000,Bogota,Tarjeta,
+1005,2026-11-02,Audifonos Bluetooth,Audio,-1,140000,Barranquilla,Transferencia,Devolucion?
+1006,2026-11-02,Webcam HD,Perifericos,3,N/A,Bogota,N/A,Sin precio en sistema
+1007,2026/11/03,Silla Ergonomica,Muebles,1,890000,Medellin,Tarjeta,
+1008,2026-11-03,Cable USB-C,Accesorios,5,25000,Cartagena,Efectivo,
+1008,2026-11-03,Cable USB-C,Accesorios,5,25000,Cartagena,Efectivo,
+1009,2026-11-03,  cable usb-c ,accesorios,5,25000,Cartagena,efectivo ,
+1010,2026-11-04,"Laptop 15""",Computadores,1,3250000,Bogota,Transferencia,
+1011,fecha_invalida,Base Refrigerante,Accesorios,2,65000,Cali,Tarjeta,Revisar fecha
+1012,2026-11-04,Mouse Gamer,Perifericos,0,95000,Medellin,Efectivo,Cantidad cero
+1013,2026-11-05,Disco SSD 1TB,Almacenamiento,2,$310.000,Bucaramanga,Tarjeta,
+1014,2026-11-05,disco ssd 1tb,almacenamiento,2,310000,bucaramanga,tarjeta,
+1015,2026-11-05,Microfono USB,Audio,,220000,Bogota,Transferencia,Falta cantidad
+1016,2026-11-06,Pad Mouse XL,Accesorios,dos,38000,Pereira,Efectivo,Cantidad en texto
+1017,11-06-2026,Monitor 27 Curvo,Pantallas,1,1.150.000 COP,Medellin,Tarjeta,
+1018,2026-11-06,Hub USB 7 Puertos,Accesorios,2,-45000,Cali,Efectivo,Precio negativo
+1019,2026-11-07,Teclado Mecanico,Perifericos,1,185000,,Tarjeta,Ciudad vacia
+1020,2026-11-07,Lampara Escritorio,,2,110000,Barranquilla,Transferencia,Categoria vacia
+1021,2026-11-07,  AUDIFONOS BLUETOOTH ,Audio,2,140000,BOGOTA,,
+1022,2026-11-08,Cargador Rapido 65W,Accesorios,3,88000,Medellin,Tarjeta,
+1023,2026-11-08,Camara Web 4K,Perifericos,1,460000,Cali,Transferencia,
+1024,2026-11-08,Webcam HD,Perifericos,2,130000,Bogotá,Efectivo,Con tilde
+1025,2026-11-09,Soporte Laptop,Muebles,1,79000,Manizales,Tarjeta,
+1026,2026-11-09,Disco SSD 1TB,Almacenamiento,1,310000,Medellín,Tarjeta,
+1027,2026-11-10,Parlantes Escritorio,Audio,2,195000,Cartagena,Efectivo,
+1028,2026-11-10,  silla ergonomica ,Muebles,1,890000,Medellin,Tarjeta,
+1029,2026-11-10,Memoria USB 128GB,Almacenamiento,3,sin_precio,Bogota,Efectivo,
+1030,2026-11-11,Adaptador HDMI,Accesorios,2,42000,Cali,Tarjeta,
+1031,2026-11-11,Teclado Mecanico,Perifericos,2,185000,Bogota,Tarjeta,
+1032,2026-11-12,Tablet 10 Pulgadas,Computadores,1,1280000,Barranquilla,Transferencia,
+1033,2029-05-15,Monitor 24 Pulgadas,Pantallas,1,720000,Bogota,Tarjeta,Fecha futura
+1034,2026-11-12,,Accesorios,4,15000,Cali,Efectivo,Producto vacio
+1035,2026-11-13,Mouse Inalambrico,Perifericos,10,"$ 82,500.00",Bogota,Transferencia,Formato moneda mixto
+,,,,,,,,
+1036,2026-11-13,Teclado Mecánico,Periféricos,1,185000,Bogota,Tarjeta,Con tildes
+1037,2026-11-14,Cable HDMI 2m,Accesorios,9999,30000,Medellin,Tarjeta,Outlier cantidad
+1038,2026-11-14,Base Laptop Aluminio,Muebles,2,95000,Cali,Cripto,Metodo desconocido
